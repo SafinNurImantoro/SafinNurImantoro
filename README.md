@@ -1,75 +1,68 @@
-![Header](./img/header.png)
-
-<img align="right" height="120" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExd203Z2s5YzFlZGUydXZ4eGV2dm43dDFmb3ZzbWpra3c4cWs1MTAzOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/TyCVCdmXJHnK3yHjqy/giphy.gif"  />
-
-###
-
-<h3 align="left">💻 Junior Front-End Developer | 🌱 Laravel Enthusiast</h3>
-
-###
-
-<h2 align="left">👨‍💻 About Me</h2>
-
-###
-
-<br clear="both">
-
-<img align="right" height="150" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzJjYThpY2Rmc3A1bWlhZWgzOHYycGcyc2l0M3RhYTJ3bHR3bnlxaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4TmxH7ZMn1aYE/giphy.gif"  />
-
-###
-
-<p align="left">I'm a passionate Junior Front-End Developer currently studying at Universitas Buana Perjuangan Karawang.<br>My main focus is on creating clean, modern, and user-friendly web interfaces.<br><br>✨ Currently, I'm exploring:<br><br>Front-End Development with React & Vue<br>Back-End fundamentals with Laravel Framework<br>Building full-stack web applications step by step<br><br>🌍 I enjoy learning new technologies, contributing to projects, and solving real-world problems with code.<br>I aim to grow as a developer who can deliver impactful digital solutions.</p>
-
-###
-
-<img src="https://raw.githubusercontent.com/SafinNurImantoro/SafinNurImantoro/output/snake.svg" alt="Snake animation" />
-
-###
-
-<h3 align="center">🔧 TECH STACK</h3>
-
-###
-
-<img align="right" height="170" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHIweWUxYXh1cWRmcHYwcmxoOHU2YzdlaW1uNnQ4Zm5vdWF4a3N5biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/W9MrfVxE4s2Zi/giphy.gif"  />
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" height="40" alt="laravel logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ionic/ionic-original.svg" height="40" alt="ionic logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="androidstudio logo"  />
+<div align="center">
+  <img src="./img/header.png" alt="Safin Nur Imantoro Banner" width="100%" />
+  <h3>Junior Front-End Developer &amp; Laravel Enthusiast</h3>
+  <p>
+    Informatics Engineering student at <strong>Universitas Buana Perjuangan Karawang</strong>.<br />
+    Focused on building clean, modern, and user-friendly web interfaces.
+  </p>
+  <p>
+    <a href="https://github.com/SafinNurImantoro?tab=repositories">
+      <img src="https://img.shields.io/badge/Explore_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
+    </a>
+    <a href="https://github.com/SafinNurImantoro">
+      <img src="https://img.shields.io/badge/Open_for_Collaboration-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="Open for Collaboration" />
+    </a>
+  </p>
 </div>
 
-###
+## 👨‍💻 About Me
 
-<h3 align="left">📫 Connect with Me :  <br><br>📧 Email: if23.safinimantoro.ubpkarawang.ac.id</h3>
+- 🎓 Currently pursuing a degree in **Informatics Engineering** at Universitas Buana Perjuangan Karawang
+- 🌱 Exploring modern **Front-End Development** with **React, Vue, & TypeScript** alongside **Laravel** for full-stack web apps
+- 💡 Interested in clean UI implementation, scalable web architecture, and solving real-world problems through code
 
-###
+## 🛠️ Tech Stack
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SafinNurImantoro/SafinNurImantoro/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SafinNurImantoro/SafinNurImantoro/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/SafinNurImantoro/SafinNurImantoro/output/pacman-contribution-graph.svg">
-</picture>
+**Frontend**  
+[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white]
+[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white]
+[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black]
+[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white]
+[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB]
+[https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D]
+[https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white]
+[https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white]
+[https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white]
 
-###
+**Backend & Mobile**  
+[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white]
+[https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white]
+[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white]
+[https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white]
+[https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white]
+
+**Tools & Design**  
+[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white]
+[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white]
+[https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white]
+
+## 🚀 Featured Projects
+
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| [**SintasApp**](https://github.com/SafinNurImantoro/SintasApp) | `TypeScript` | TypeScript web application |
+| [**Ecopilah**](https://github.com/SafinNurImantoro/Ecopilah) | `Vue.js` | Environmental & waste-sorting web project |
+| [**Presensi-KKN**](https://github.com/SafinNurImantoro/Presensi-KKN) | `JavaScript` | KKN attendance management web app |
+| [**BarcodeMenu**](https://github.com/SafinNurImantoro/BarcodeMenu) | `PHP` | Digital barcode-based menu system |
+| [**Sentiment-Analysis-NLP**](https://github.com/SafinNurImantoro/Sentiment-Analysis-NLP) | `HTML / NLP` | Sentiment analysis project |
+
+## 📊 GitHub Activity
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SafinNurImantoro/SafinNurImantoro/output/snake.svg" alt="Contribution Snake Animation" width="100%" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=SafinNurImantoro&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SafinNurImantoro&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
+</div>
